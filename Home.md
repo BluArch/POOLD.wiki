@@ -1,1 +1,7 @@
-# Welcome to POOLD, where we are helping YOU save on grocery costs by splitting up large bulk orders
+# Welcome to the Wiki for POOLD
+
+Project documentation can be found in the [Documentation Folder](https://github.com/BluArch/POOLD/tree/main/Documentation) in the main repository, but is here in a shortened way to be easier to navigate. Below is the table of contents to help navigate these pages:
+
+## Table of Contents
+
+
