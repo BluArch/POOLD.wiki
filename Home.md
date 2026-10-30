@@ -4,3 +4,5 @@ Project documentation can be found in the [Documentation Folder](https://github.
 
 ## Table of Contents
 * [Functional Requirements](https://github.com/BluArch/POOLD/wiki/Functional-Requirements)
+* [User Personas](https://github.com/BluArch/POOLD/wiki/User-Personas)
+* [User Stories](https://github.com/BluArch/POOLD/wiki/User-Stories)
