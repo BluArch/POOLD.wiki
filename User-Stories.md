@@ -1,6 +1,6 @@
 On this page you will find information of the user stories that drive the development of this project as per the personas in [user personas](https://github.com/BluArch/POOLD/wiki/User-Personas). These will be changed/added as the project progresses
 
-##Maya - The Cost-Conscious Student
+## Maya - The Cost-Conscious Student
 
 ### Pricing and quantity
 
