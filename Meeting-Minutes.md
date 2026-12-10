@@ -1,4 +1,10 @@
-## Meeting - November 26
+## December 7
+1. Organizing final submission parts
+
+## December 2
+1. Discuss final draft of script, look over slideshow
+
+## November 26
 
 1. Github tasks
 * [Identify whether an item is out of stock](https://github.com/BluArch/POOLD/issues/37)
@@ -26,7 +32,7 @@ Open to substitution option?
 
 4. Second Costco run - Thursday November 26th
 
-## Meeting plan - November 19
+## November 19
 
 1. Giving buyers flexibility
 Referring to notes from previous meeting
@@ -79,7 +85,7 @@ Sign in process was good, but student was a confusing input field
 When selecting memberships, all options appear to be selected because the only difference is the little checkmark
 Banking information needed was confusing, usually only need Name, Card Number, Expiry Date, CVV If a guest signs in by scanning their membership code, pop up shouldn’t be necessary unless signing in manually
 
-## Meeting plan - November 16
+## November 16
 1. Product page/ feature changes to be made (5 minutes)
 - Images on ”how organizing works” page text shortened, very wordy
 - Orange and Green color contrast bad for colourblindness
