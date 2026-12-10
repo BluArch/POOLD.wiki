@@ -61,30 +61,6 @@ If Buyer doesn’t show up
 Better update list
 Add more lists to be added to grocery lists
 
-Notes:
-Im a new user so Im gonna sign up
-I’m gonna enter my name and student
-Student ID, why is that needed? What if two people input the same one?
-Putting in information - email, date of birth
-Start at the explore page, finding my gym
-The gym data that autofills when first signing in, what gym is it from?
-Gym joined notification on the home page, now we’ll sign the waiver
-What if I fill in my own info for emergency contact, will it check that, it did take that
-When selecting membership, all options look like they’re selected because they’re all green
-Bank info is interesting because it wants my transit number and institution number, usually just wants name, number, ccv
-Selected day pass, not renting anything
-
-hello I am the employee, can i scan your ID?
-after scanning in Nikhil, pop up gives options of back to search and manual check in even though he doesn’t need to be, could give
-If I am in a interaction with another guest and someone else checks in, it disturbs my ongoing interaction, pop up doesn’t feel necessary unless i have to check them in manually
-Back to search naming on the pop up is confusing because it goes back to scanning
-
-
-TLDR:
-Sign in process was good, but student was a confusing input field
-When selecting memberships, all options appear to be selected because the only difference is the little checkmark
-Banking information needed was confusing, usually only need Name, Card Number, Expiry Date, CVV If a guest signs in by scanning their membership code, pop up shouldn’t be necessary unless signing in manually
-
 ## November 16
 1. Product page/ feature changes to be made (5 minutes)
 - Images on ”how organizing works” page text shortened, very wordy
