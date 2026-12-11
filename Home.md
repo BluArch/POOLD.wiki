@@ -11,6 +11,7 @@ Familiarizing with the App:
 
 Feature Justification:
 * [Functional Requirements](https://github.com/BluArch/POOLD/wiki/Functional-Requirements)
+* [Non-Functional Requirements](https://github.com/BluArch/POOLD/wiki/Non%E2%80%90Functional-Requirements)
 
 ## Meeting/Test Tracking
 * [Meeting Minutes](https://github.com/BluArch/POOLD/wiki/Meeting-Minutes)
