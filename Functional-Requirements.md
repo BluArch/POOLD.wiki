@@ -27,9 +27,9 @@
 * **FR-18 (Must):** The app calculates each member's exact total automatically, including taxes and any shared fees, so no one needs to split a receipt manually
 * **FR-19 (Must):** Members can see the amount owed, mark it as paid (e-transfer is the expected method), and the organizer can confirm the payment was received
 * **FR-20 (Must):** Dashboard for the organizer showing who has committed, who has paid, and what is outstanding
-***FR-21 (Should):** Optional organizer compensation: a gas/travel share or a small service fee, split transparently across members
-***FR-22 (Should):** Option to collect payment before purchase (to reduce the organizer's upfront cost risk), with the final receipt reconciled afterward
-***FR-23 (Could):** After shopping, the organizer uploads the receipt and the app adjusts shares for price differences or unavailable items
+* **FR-21 (Should):** Optional organizer compensation: a gas/travel share or a small service fee, split transparently across members
+* **FR-22 (Should):** Option to collect payment before purchase (to reduce the organizer's upfront cost risk), with the final receipt reconciled afterward
+* **FR-23 (Could):** After shopping, the organizer uploads the receipt and the app adjusts shares for price differences or unavailable items
 
 ## Changes after commitment
 * ** FR-24 (Must):** If an item is out of stock or the price changes, the organizer can update the order and the app notifies all affected members and recalculates totals
