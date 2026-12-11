@@ -7,6 +7,7 @@ Familiarizing with the App:
 * [Core Features](https://github.com/BluArch/POOLD/wiki/Core-Features)
 * [User Personas](https://github.com/BluArch/POOLD/wiki/User-Personas)
 * [User Stories](https://github.com/BluArch/POOLD/wiki/User-Stories)
+* [Costco Catalog](https://github.com/BluArch/POOLD/wiki/POOLD-Costco-Catalogue-and-Price-Comparison)
 
 Feature Justification:
 * [Functional Requirements](https://github.com/BluArch/POOLD/wiki/Functional-Requirements)
