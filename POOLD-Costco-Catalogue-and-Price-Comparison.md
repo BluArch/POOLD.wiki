@@ -4,4 +4,4 @@ Within the app, Costco's catalogue will be scraped daily to ensure that it's sto
 
 This document has also been used to compare the prices of equivalent items across Walmart, Thrift Foods, and Save-On-Foods
 
-[POOLD Costco Catalogue and Price Comparison (1).docx](https://github.com/user-attachments/files/36183589/POOLD.Costco.Catalogue.and.Price.Comparison.1.docx)
+[POOLD Costco Catalogue and Price Comparison](https://github.com/user-attachments/files/36183589/POOLD.Costco.Catalogue.and.Price.Comparison.1.docx)
