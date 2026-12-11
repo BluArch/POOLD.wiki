@@ -38,7 +38,7 @@
 ## Pickup and logistics
 * **FR-26 (Must):** The organizer sets a pickup location and time slot; members confirm they can attend
 * **FR-27 (Should):** Suggested safe public pickup points, including UVic campus locations, and a note of walking time from the member's location
-***FR-28 (Could):** Pickup check-in so the organizer can mark that a member has picked up their items
+* **FR-28 (Could):** Pickup check-in so the organizer can mark that a member has picked up their items
 
 ## Communication
 * **FR-29 (Must):** Push or email notifications for: new group invites, deadline reminders, price or item changes, payment requests, and pickup reminders
