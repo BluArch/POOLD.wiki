@@ -1,6 +1,6 @@
 ### Welcome to the Wiki for POOLD
 
-Project documentation can be found in the [Documentation Folder](https://github.com/BluArch/POOLD/tree/main/Documentation) in the main repository, but is here in a shortened way to be easier to navigate. Below is the table of contents to help navigate these pages:
+Project documentation can be found in the [Documentation Folder](https://github.com/BluArch/POOLD/tree/main/Documentation) in the main repository, but the wiki is the store the core information as to be easier to navigate. Below is the table of contents to help navigate these pages:
 
 ## Table of Contents
 Familiarizing with the App:
