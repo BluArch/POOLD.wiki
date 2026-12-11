@@ -25,11 +25,11 @@ On this page is the main features found within the POOLD app, their implementati
 - During pickup, each buyer shows the organizer their personal receipt to easily communicate the shares of each user (FR-14).
 
 ### Money Management
+- Stripe is intended to be used for transactions, all payments currently are test-mode only. Stripe was chosen as it allows immediate withdrawal of money. 
 - Buyers pay the store price plus a 15% markup, plus a 5% service fee on that total to cover card processing.
 - Starting shopping charges the card holds and pays the organizer the store cost of the buyers' shares. The organizer pays for their own share at the store.
 - After hand-out, the organizer earns $50 or 10% of buyers' groceries, whichever is greater. POOLD breaks even at about $333 of groceries for four paying members (FR-21).
 - A buyer who misses pickup receives a no-show mark. If the organizer never reaches pickup, the order is cancelled and every buyer is fully refunded.
-- All payments are test-mode only in the current MVP. No real money moves.
 
 ### Account Verification
 - Accounts require an @uvic.ca email address, which ties every user to the university community and builds trust between strangers meeting for pickup (FR-1). Local demo accounts are the only exception.
