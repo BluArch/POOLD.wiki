@@ -32,8 +32,8 @@
 * **FR-23 (Could):** After shopping, the organizer uploads the receipt and the app adjusts shares for price differences or unavailable items
 
 ## Changes after commitment
-* ** FR-24 (Must):** If an item is out of stock or the price changes, the organizer can update the order and the app notifies all affected members and recalculates totals
-* ** FR-25 (Should):** A minimum-participation threshold: the order only proceeds if enough shares are committed, otherwise it is cancelled automatically
+* **FR-24 (Must):** If an item is out of stock or the price changes, the organizer can update the order and the app notifies all affected members and recalculates totals
+* **FR-25 (Should):** A minimum-participation threshold: the order only proceeds if enough shares are committed, otherwise it is cancelled automatically
 
 ## Pickup and logistics
 * **FR-26 (Must):** The organizer sets a pickup location and time slot; members confirm they can attend
