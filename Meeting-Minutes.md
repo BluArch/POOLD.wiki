@@ -13,9 +13,11 @@
 2. Second Costco Run
 
 3. Final Costco test
+Over the weekend
 
 
 Opened through QR window, app will open to it if during pickup window
+
 Open to substitution option?
 
 ## Meeting - November 23 
@@ -30,7 +32,7 @@ Open to substitution option?
 
 3. Script writing November 24th
 
-4. Second Costco run - Thursday November 26th
+4. Costco run - Thursday November 26th
 
 ## November 19
 
